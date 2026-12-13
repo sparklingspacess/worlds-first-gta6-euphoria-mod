@@ -1,6 +1,8 @@
 # worlds-first-gta6-euphoria-mod
 World's first GTAVI Euphoria mod.
 
+**MAKE SURE TO RUN THIS BEFORE SELECTING YOUR ACCOUNT IN GAME**
+
 Only tested with *LarpCity*. (https://github.com/larpcity/larp)
 
 # Setup
