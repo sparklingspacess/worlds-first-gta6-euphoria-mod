@@ -1,7 +1,7 @@
 local imgName = "IMAGENAME"
 
 function set(name, offset, value)
-    local base = getAddress("larp-image-b99f876b74d4a77f.dll")
+    local base = getAddress(imgName)
     writeFloat((base + offset), value)
 end
 
