@@ -5,13 +5,12 @@ function set(name, offset, value)
     writeFloat((base + offset), value)
 end
 
---weird but seems to be correct
-local trueInFloatLanguage = 1.0
+--fabs(value) > threshold
+local trueInFloatLanguage = 1.875
 local falseInFloatLanguage = 0.0
 
 set("EnableStaticBalance", 0x6db399f, trueInFloatLanguage)
 
---???
 set("staticBalance", 0x6db9689, trueInFloatLanguage)
 
 set("fBalanceRecoveryRate", 0x6c43afe, 0.2)
